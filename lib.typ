@@ -1,1 +1,1 @@
-#import "/util/template.typ": template
+#import "util/template.typ": template
